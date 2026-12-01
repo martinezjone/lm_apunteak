@@ -107,6 +107,45 @@ ikasleak.push("Jon");            // ["Ane", "Iker", "Nora", "Jon"]
 const azkena = ikasleak.pop();   // "Jon" kentzen du eta itzultzen du
 ```
 
+### Hasieran edo erdian
+
+**Hasieran** lan egiteko, `push` eta `pop`-en baliokideak diren bi metodo daude:
+
+| Metodoa | Zer egiten du | Zer itzultzen du |
+|---|---|---|
+| `unshift(x)` | `x` hasieran gehitzen du | Luzera berria |
+| `shift()` | Lehena kentzen du | Kendutako elementua |
+
+```js
+const ikasleak = ["Ane", "Iker", "Nora"];
+ikasleak.unshift("Jon");              // ["Jon", "Ane", "Iker", "Nora"]
+const lehena = ikasleak.shift();      // "Jon" kentzen du eta itzultzen du
+```
+
+**Edozein posiziotan** aritzeko `splice(posizioa, zenbatKendu, ...berriak)` erabiltzen da:
+
+```js
+const ikasleak = ["Ane", "Iker", "Nora"];
+
+ikasleak.splice(1, 0, "Jon");    // 1. posizioan, 0 kendu eta "Jon" sartu
+                                 // ["Ane", "Jon", "Iker", "Nora"]
+
+ikasleak.splice(2, 1);           // 2. posizioan, 1 kendu
+                                 // ["Ane", "Jon", "Nora"]
+```
+
+`splice`-k kendutako elementuak dituen **array** bat itzultzen du (adibidean `["Iker"]`), ez elementua bakarrik.
+
+Balioa badakizu baina posizioa ez, `indexOf`-ek ematen dizu (edo `-1`, ez badago):
+
+```js
+const pos = ikasleak.indexOf("Jon");   // 1
+ikasleak.splice(pos, 1);               // "Jon" kentzen du
+```
+
+!!! note "Misioan `push` bakarrik behar duzu"
+    Gainerakoa badagoela jakiteko da, eta interneteko adibideetan ikusten duzunean ezagutzeko.
+
 !!! example "Probatu kontsolan"
     1. `const zerrenda = ["a", "b", "c"]; zerrenda[10]`
     2. `zerrenda.push("d")`: begiratu zer itzultzen duen eta nola geratzen den `zerrenda`.

@@ -107,6 +107,45 @@ alumnado.push("Jon");            // ["Ane", "Iker", "Nora", "Jon"]
 const ultimo = alumnado.pop();   // quita "Jon" y lo devuelve
 ```
 
+### Al principio o en medio
+
+Para trabajar por el **principio** hay dos métodos equivalentes a `push` y `pop`:
+
+| Método | Qué hace | Devuelve |
+|---|---|---|
+| `unshift(x)` | Añade `x` al principio | La nueva longitud |
+| `shift()` | Quita el primero | El elemento quitado |
+
+```js
+const alumnado = ["Ane", "Iker", "Nora"];
+alumnado.unshift("Jon");             // ["Jon", "Ane", "Iker", "Nora"]
+const primero = alumnado.shift();    // quita "Jon" y lo devuelve
+```
+
+Para una **posición cualquiera** se usa `splice(posicion, cuantosQuitar, ...nuevos)`:
+
+```js
+const alumnado = ["Ane", "Iker", "Nora"];
+
+alumnado.splice(1, 0, "Jon");    // en la posición 1, quita 0 y mete "Jon"
+                                 // ["Ane", "Jon", "Iker", "Nora"]
+
+alumnado.splice(2, 1);           // en la posición 2, quita 1
+                                 // ["Ane", "Jon", "Nora"]
+```
+
+`splice` devuelve un **array** con los elementos que ha quitado (`["Iker"]` en el ejemplo), no el elemento suelto.
+
+Si sabes el valor pero no la posición, `indexOf` te la da (o `-1` si no está):
+
+```js
+const pos = alumnado.indexOf("Jon");   // 1
+alumnado.splice(pos, 1);               // quita "Jon"
+```
+
+!!! note "En la misión solo necesitas `push`"
+    El resto es para que sepas que existe y lo reconozcas cuando lo veas en ejemplos de internet.
+
 !!! example "Pruébalo en la consola"
     1. `const lista = ["a", "b", "c"]; lista[10]`
     2. `lista.push("d")`: mira qué devuelve y cómo queda `lista`.
