@@ -127,12 +127,17 @@ Para una **posición cualquiera** se usa `splice(posicion, cuantosQuitar, ...nue
 ```js
 const alumnado = ["Ane", "Iker", "Nora"];
 
-alumnado.splice(1, 0, "Jon");    // en la posición 1, quita 0 y mete "Jon"
-                                 // ["Ane", "Jon", "Iker", "Nora"]
+// Insertar: en la posición 1, quita 0 y mete "Jon"
+alumnado.splice(1, 0, "Jon");    // ["Ane", "Jon", "Iker", "Nora"]
 
-alumnado.splice(2, 1);           // en la posición 2, quita 1
-                                 // ["Ane", "Jon", "Nora"]
+// Quitar: en la posición 2 (ahora es "Iker"), quita 1
+alumnado.splice(2, 1);           // ["Ane", "Jon", "Nora"]
+
+// Reemplazar: en la posición 0 ("Ane"), quita 1 y mete "Maite"
+alumnado.splice(0, 1, "Maite");  // ["Maite", "Jon", "Nora"]
 ```
+
+Recuerda que las posiciones empiezan en 0 y que cada `splice` trabaja sobre el array tal como lo ha dejado el anterior.
 
 `splice` devuelve un **array** con los elementos que ha quitado (`["Iker"]` en el ejemplo), no el elemento suelto.
 

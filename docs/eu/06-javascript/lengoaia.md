@@ -127,12 +127,17 @@ const lehena = ikasleak.shift();      // "Jon" kentzen du eta itzultzen du
 ```js
 const ikasleak = ["Ane", "Iker", "Nora"];
 
-ikasleak.splice(1, 0, "Jon");    // 1. posizioan, 0 kendu eta "Jon" sartu
-                                 // ["Ane", "Jon", "Iker", "Nora"]
+// Txertatu: 1. posizioan, 0 kendu eta "Jon" sartu
+ikasleak.splice(1, 0, "Jon");    // ["Ane", "Jon", "Iker", "Nora"]
 
-ikasleak.splice(2, 1);           // 2. posizioan, 1 kendu
-                                 // ["Ane", "Jon", "Nora"]
+// Kendu: 2. posizioan (orain "Iker" dago), 1 kendu
+ikasleak.splice(2, 1);           // ["Ane", "Jon", "Nora"]
+
+// Ordeztu: 0. posizioan ("Ane"), 1 kendu eta "Maite" sartu
+ikasleak.splice(0, 1, "Maite");  // ["Maite", "Jon", "Nora"]
 ```
+
+Gogoratu posizioak 0tik hasten direla, eta `splice` bakoitzak aurrekoak utzi duen arrayaren gainean lan egiten duela.
 
 `splice`-k kendutako elementuak dituen **array** bat itzultzen du (adibidean `["Iker"]`), ez elementua bakarrik.
 
