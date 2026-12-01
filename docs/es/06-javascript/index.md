@@ -1,274 +1,41 @@
-# JavaScript
+# JavaScript: Misión Txurdi-1
 
-## Introducción
+Hasta ahora las páginas que has hecho son estáticas: el HTML define el contenido y el CSS, el aspecto. Con **JavaScript** la página puede cambiar mientras se muestra: escribir textos, cambiar imágenes, poner o quitar clases CSS o crear elementos nuevos.
 
-JavaScript surgió en Netscape y **no tiene nada que ver con Java**, más
-allá del nombre. Características clave:
+Vas a aprenderlo con un reto: la **Misión Txurdi-1**. Tienes una página de lanzamiento a Marte que está apagada, y tu trabajo es encenderla escribiendo JavaScript.
 
-- Es **interpretado** por el navegador, no se compila a bytecode.
-- Está estandarizado como **ECMAScript**, aunque el grado de cumplimiento
-  varía entre navegadores.
-- Está basado en **prototipos**, no en clases (aunque ES6 añade una
-  sintaxis de clases sobre ese mismo modelo).
-- Tiene **tipado débil**: permite conversiones de tipo automáticas.
+[Descargar la Misión Txurdi-1](../../descargas/mision-txurdi-1-es.zip){ .md-button .md-button--primary }
 
-## Tipos de datos
+## Qué hay en la carpeta
 
-JavaScript admite: números, cadenas de texto, booleanos (valores lógicos),
-`undefined` (al acceder a una variable no inicializada) y `null`
-(representa la ausencia intencionada de valor).
+| Fichero | Para qué |
+|---|---|
+| `index.html` | La página de la misión. Ábrela con el navegador (doble clic); no hace falta servidor. |
+| `script.js` | **Tu fichero.** Los retos están escritos como comentarios: escribe tu código debajo de cada uno. |
+| `estilos.css`, `textos.js`, `comprobador.js`, `img/` | La página y el marcador. **No los toques.** |
 
-La directiva `"use strict"` obliga a cumplir reglas más estrictas del
-lenguaje, por ejemplo impidiendo el acceso a variables no declaradas.
+## Cómo se trabaja
 
-## Constantes y variables
+Repite este ciclo cada vez que escribas algo:
 
-Las variables se declaran con `let` (el estándar actual) o con el
-obsoleto `var`; los valores inmutables se declaran con `const`:
+> Escribo en `script.js` → **guardo** → **recargo** la página → miro la **consola** (F12) → pulso **Comprobar misión**.
 
-```javascript
-"use strict"
-const gravedad = 9.81;
-let posicion = 42;
-```
+- Cada reto superado suma puntos. Son 17 retos y 100 puntos; con 100 se desbloquea el **despegue** del cohete.
+- Los retos que no superas muestran una **pista** en el marcador.
+- El **ordenador de a bordo** (en el marcador) enseña el valor y el tipo de cada variable que creas. Te sirve para comprobar que has guardado lo que creías.
+- Los puntos se guardan en el navegador: puedes recargar y cerrar la página sin perderlos.
 
-## Concatenación de cadenas
+!!! warning "Escribe los nombres tal cual"
+    El marcador busca tus variables y los elementos de la página por su nombre: `nombreNave`, `combustibleTotal`, `#planeta`… Si escribes `nombrenave`, para el marcador no existe.
 
-La concatenación tradicional usa el operador `+`:
+## Las dos partes de la misión
 
-```javascript
-let nombreCompleto = nombre + " " + apellido1 + " " + apellido2;
-```
+| Parte | Qué aprendes | Retos | Apuntes |
+|---|---|---|---|
+| **1. Preparar la misión** | El lenguaje: variables, tipos, arrays, `prompt`, funciones, `if` y `for` | 8 retos | [El lenguaje](lengoaia.md) |
+| **2. Encender el panel** | El DOM: cambiar la página desde JavaScript | 9 retos | [El DOM](dom.md) |
 
-Los *template literals* de ES6 (comillas invertidas) ofrecen una sintaxis
-más limpia:
+Los apuntes están ordenados igual que los retos: cada apartado termina con el reto que puedes hacer con lo que acabas de ver. Si te atascas, mira [Errores y chuleta](txuleta.md).
 
-```javascript
-let nombreCompleto = `${nombre} ${apellido1} ${apellido2}`;
-```
-
-## Inclusión en HTML
-
-```html
-<script src="script.js" defer></script>
-```
-
-El código también puede incluirse directamente entre `<script>` y
-`</script>`, tanto en el `<head>` como en el `<body>`:
-
-```javascript
-"use strict"
-let miVariable = 42;
-document.write(miVariable);
-```
-
-## Estructuras de control
-
-El `if-else` funciona igual que en Java, con los mismos operadores
-lógicos (`&&`, `||`):
-
-```javascript
-if (varA > varB) {
-    document.write("El primero es mayor");
-} else {
-    document.write("El segundo es mayor");
-}
-```
-
-## Arrays
-
-Los arrays admiten elementos de distintos tipos y se redimensionan
-dinámicamente:
-
-```javascript
-let nombres = new Array();
-nombres[0] = "Juan Perez";
-nombres[1] = "Pedro Diaz";
-
-let numeros = new Array(2);
-numeros[0] = 23;
-numeros[1] = -45.23;
-```
-
-## Bucle `for`
-
-For clásico, accediendo a la longitud del array con `.length`:
-
-```javascript
-for (let i = 0; i < numeros.length; i++) {
-    document.write("Posición " + i + ": " + numeros[i]);
-}
-```
-
-Iteración estilo *foreach* con `for...in`:
-
-```javascript
-for (let posicion in numeros) {
-    document.write("Posición " + posicion + ": " + numeros[posicion]);
-}
-```
-
-## Bucle `while`
-
-```javascript
-let pos = 0;
-while (pos < numeros.length) {
-    document.write(numeros[pos]);
-    pos++;
-}
-```
-
-## Funciones
-
-Las funciones aceptan parámetros y devuelven un valor con `return`:
-
-```javascript
-function calcularMedia(valores) {
-    let suma = 0;
-    for (let pos in valores) {
-        suma = suma + valores[pos];
-    }
-    return suma / valores.length;
-}
-```
-
-Las funciones son valores asignables: se omiten los paréntesis al
-asignarlas y se incluyen al ejecutarlas:
-
-```javascript
-let despedida = decirAdios; // asignación
-despedida("Tom");            // ejecución
-```
-
-ES6 permite parámetros con valor por defecto:
-
-```javascript
-function saludar(saludo = "Hola", persona = "Juan") {
-    alert(`${saludo} ${persona}`);
-}
-```
-
-## Programación orientada a objetos
-
-JavaScript permite crear objetos sin necesidad de definir una clase:
-
-```javascript
-let empleado = {
-    nombre: "Pepe Perez",
-    edad: 27,
-    estaJubilado: function() {
-        return this.edad > 65;
-    }
-};
-document.write(empleado.nombre);
-document.write(empleado.estaJubilado());
-```
-
-## Manipulación del DOM
-
-```js
-const titulo = document.querySelector("h1");
-titulo.textContent = "Nuevo título";
-```
-
-## Eventos
-
-```js
-document.querySelector("button").addEventListener("click", () => {
-    alert("¡Hola!");
-});
-```
-
-## jQuery
-
-jQuery utiliza la función `$` para seleccionar elementos mediante
-selectores CSS, devolviendo un objeto con métodos y propiedades propios.
-
-## Gestión de eventos
-
-El método `click` asocia una función al evento de pulsación:
-
-```javascript
-$(document).ready(inicio);
-
-function inicio() {
-    let boton = $("#id-boton");
-    boton.click(gestionarClick);
-}
-
-function gestionarClick() {
-    let div = $("#div-texto");
-    div.fadeOut();
-}
-```
-
-!!! warning "Importante"
-    Las funciones se pasan por referencia (sin paréntesis) a `.ready()` y
-    a `.click()`. Si se añaden paréntesis, la función se ejecuta
-    inmediatamente en lugar de asociarse al evento.
-
-Otros eventos habituales: `click`, `dblclick`, `mouseover`.
-
-## Lectura y escritura de atributos
-
-Para leer el valor de un campo se usa `.val()`, y para comprobar si un
-checkbox o radio está marcado, `.prop("checked")`:
-
-```javascript
-function gestionarGenero() {
-    let cuadroTexto = $("#informe");
-    cuadroTexto.val("Bienvenido Sr.");
-}
-
-let checkbox = $("#bus");
-checkbox.click(contarSeleccionados);
-
-function contarSeleccionados() {
-    let total = 0;
-    let ids = ["#bus", "#coche", "#bici", "#tren"];
-    for (let pos in ids) {
-        if ($(ids[pos]).prop("checked")) {
-            total++;
-        }
-    }
-}
-```
-
-Los valores de listas desplegables se leen igualmente con `.val()`.
-
-## Otros métodos útiles
-
-- `.slideDown()` / `.slideUp()` — muestran/ocultan con animación de
-  deslizamiento.
-- `.fadeOut()` / `.fadeIn()` — efectos de desvanecido.
-- `.addClass()` / `.removeClass()` — añaden/quitan clases CSS
-  dinámicamente.
-- `.html()` — modifica el contenido interno de un elemento.
-
-## Validación de reglas de negocio
-
-Un patrón habitual es validar combinaciones de opciones incompatibles,
-por ejemplo "un motor diésel no puede superar los 2300cc":
-
-```javascript
-function esConfiguracionValida() {
-    if ($("#diesel").prop("checked") && $("#2300cc").prop("checked")) {
-        alert("Incompatible: diésel con 2300cc");
-        return false;
-    }
-    return true;
-}
-```
-
-Este tipo de comprobaciones permite construir aplicaciones interactivas:
-formularios con validación, calculadoras de precios, configuradores de
-productos, etc., actualizando la interfaz según las selecciones del
-usuario.
-
-## Fetch de datos
-
-```js
-fetch("datos.json")
-    .then(response => response.json())
-    .then(datos => console.log(datos));
-```
+!!! note "Si vienes de Java"
+    Casi toda la sintaxis te va a sonar: `if`, `for`, operadores, llaves y `;`. En los apuntes nos centramos en lo que **cambia** respecto a Java, que es donde están las trampas.

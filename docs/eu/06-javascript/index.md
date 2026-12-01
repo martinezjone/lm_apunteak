@@ -1,278 +1,41 @@
-# JavaScript
+# JavaScript: Txurdi-1 misioa
 
-## Sarrera
+Orain arte egin dituzun orriak estatikoak dira: HTMLak edukia zehazten du, eta CSSak itxura. **JavaScript**-ekin, orria alda daiteke erakusten ari den bitartean: testuak idatzi, irudiak aldatu, CSS klaseak jarri edo kendu, edo elementu berriak sortu.
 
-JavaScript Netscape-n sortu zen eta **ez du zerikusirik Javarekin**,
-izenaz gain. Ezaugarri gakoak:
+Erronka baten bidez ikasiko duzu: **Txurdi-1 misioa**. Martera jaurtitzeko orri bat duzu, itzalita dagoena, eta zure lana JavaScript idatziz piztea da.
 
-- Nabigatzaileak **interpretatzen** du, ez da bytecode-ra konpilatzen.
-- **ECMAScript** gisa estandarizatuta dago, nahiz eta betetze-maila
-  nabigatzailearen arabera aldatu.
-- **Prototipoetan** oinarritua dago, ez klaseetan (nahiz eta ES6-k eredu
-  horren gainean klase-sintaxi bat gehitzen duen).
-- **Tipaketa ahula** du: motaren bihurketa automatikoak baimentzen ditu.
+[Deskargatu Txurdi-1 misioa](../../descargas/mision-txurdi-1-eu.zip){ .md-button .md-button--primary }
 
-## Datu-motak
+## Zer dago karpetan
 
-JavaScriptek hauek onartzen ditu: zenbakiak, testu-kateak, boolearrak
-(balio logikoak), `undefined` (hasieratu gabeko aldagai bati sartzean) eta
-`null` (balio-eza nahitakoa adierazten du).
+| Fitxategia | Zertarako |
+|---|---|
+| `index.html` | Misioaren orria. Ireki nabigatzailearekin (klik bikoitza); ez da zerbitzaririk behar. |
+| `script.js` | **Zure fitxategia.** Erronkak iruzkin gisa idatzita daude: idatzi zure kodea bakoitzaren azpian. |
+| `estilos.css`, `textos.js`, `comprobador.js`, `img/` | Orria eta markagailua. **Ez ukitu.** |
 
-`"use strict"` direktibak lengoaiaren arau zorrotzagoak betetzera behartzen
-du, adibidez deklaratu gabeko aldagaietara sartzea eragotziz.
+## Nola lan egin
 
-## Konstanteak eta aldagaiak
+Errepikatu ziklo hau zerbait idazten duzun bakoitzean:
 
-Aldagaiak `let`-ekin deklaratzen dira (gaur egungo estandarra) edo
-zaharkituta dagoen `var`-ekin; balio aldaezinak `const`-ekin deklaratzen
-dira:
+> `script.js`-n idatzi → **gorde** → orria **birkargatu** → **kontsolari** begiratu (F12) → sakatu **Misioa egiaztatu**.
 
-```javascript
-"use strict"
-const grabitatea = 9.81;
-let posizioa = 42;
-```
+- Gainditutako erronka bakoitzak puntuak ematen ditu. 17 erronka eta 100 puntu daude; 100ekin, suziria **jaurtitzeko** botoia agertzen da.
+- Gainditu gabeko erronkek **pista** bat erakusten dute markagailuan.
+- **Ontziko ordenagailuak** (markagailuan) sortzen duzun aldagai bakoitzaren balioa eta mota erakusten ditu. Uste duzuna gorde duzula egiaztatzeko balio dizu.
+- Puntuak nabigatzailean gordetzen dira: orria birkargatu edo itxi dezakezu, galdu gabe.
 
-## Kateen kontkatenazioa
+!!! warning "Idatzi izenak dauden bezala"
+    Markagailuak zure aldagaiak eta orriko elementuak izenez bilatzen ditu: `nombreNave`, `combustibleTotal`, `#planeta`… `nombrenave` idazten baduzu, markagailuarentzat ez dago.
 
-Kontkatenazio tradizionalak `+` eragilea erabiltzen du:
+## Misioaren bi zatiak
 
-```javascript
-let izenOsoa = izena + " " + abizena1 + " " + abizena2;
-```
+| Zatia | Zer ikasten duzu | Erronkak | Apunteak |
+|---|---|---|---|
+| **1. Misioa prestatu** | Lengoaia: aldagaiak, motak, arrayak, `prompt`, funtzioak, `if` eta `for` | 8 erronka | [Lengoaia](lengoaia.md) |
+| **2. Panela piztu** | DOMa: orria JavaScript-etik aldatu | 9 erronka | [DOMa](dom.md) |
 
-ES6ren *template literals*-ek (alderantzizko komatxoak) sintaxi
-garbiagoa eskaintzen dute:
+Apunteak erronken ordena berean daude: atal bakoitza ikusi berri duzunarekin egin dezakezun erronkarekin amaitzen da. Trabatzen bazara, begiratu [Erroreak eta txuleta](txuleta.md).
 
-```javascript
-let izenOsoa = `${izena} ${abizena1} ${abizena2}`;
-```
-
-## HTMLn txertatzea
-
-```html
-<script src="script.js" defer></script>
-```
-
-Kodea zuzenean `<script>` eta `</script>` artean ere sar daiteke, bai
-`<head>`-en bai `<body>`-n:
-
-```javascript
-"use strict"
-let nireAldagaia = 42;
-document.write(nireAldagaia);
-```
-
-## Kontrol-egiturak
-
-`if-else`-k Javan bezala funtzionatzen du, eragile logiko berdinekin
-(`&&`, `||`):
-
-```javascript
-if (aldagaiA > aldagaiB) {
-    document.write("Lehena handiagoa da");
-} else {
-    document.write("Bigarrena handiagoa da");
-}
-```
-
-## Arrayak
-
-Arrayek mota ezberdinetako elementuak onartzen dituzte eta dinamikoki
-tamaina aldatzen dute:
-
-```javascript
-let izenak = new Array();
-izenak[0] = "Juan Perez";
-izenak[1] = "Pedro Diaz";
-
-let zenbakiak = new Array(2);
-zenbakiak[0] = 23;
-zenbakiak[1] = -45.23;
-```
-
-## `for` bukla
-
-For klasikoa, array-aren luzera `.length`-rekin atzituz:
-
-```javascript
-for (let i = 0; i < zenbakiak.length; i++) {
-    document.write("Posizioa " + i + ": " + zenbakiak[i]);
-}
-```
-
-*Foreach* estiloko iterazioa `for...in`-ekin:
-
-```javascript
-for (let posizioa in zenbakiak) {
-    document.write("Posizioa " + posizioa + ": " + zenbakiak[posizioa]);
-}
-```
-
-## `while` bukla
-
-```javascript
-let pos = 0;
-while (pos < zenbakiak.length) {
-    document.write(zenbakiak[pos]);
-    pos++;
-}
-```
-
-## Funtzioak
-
-Funtzioek parametroak onartzen dituzte eta `return`-ekin balio bat
-itzultzen dute:
-
-```javascript
-function batazbestekoaKalkulatu(balioak) {
-    let batura = 0;
-    for (let pos in balioak) {
-        batura = batura + balioak[pos];
-    }
-    return batura / balioak.length;
-}
-```
-
-Funtzioak esleitu daitezkeen balioak dira: esleitzean parentesiak kentzen
-dira, eta exekutatzean sartzen dira:
-
-```javascript
-let agurra = agurEgin; // esleipena
-agurra("Tom");          // exekuzioa
-```
-
-ES6-k balio lehenetsidun parametroak baimentzen ditu:
-
-```javascript
-function agurtu(agurra = "Kaixo", pertsona = "Jon") {
-    alert(`${agurra} ${pertsona}`);
-}
-```
-
-## Objektuei zuzendutako programazioa
-
-JavaScriptek klase bat definitu beharrik gabe objektuak sortzeko aukera
-ematen du:
-
-```javascript
-let langilea = {
-    izena: "Pepe Perez",
-    adina: 27,
-    erretiratutaDago: function() {
-        return this.adina > 65;
-    }
-};
-document.write(langilea.izena);
-document.write(langilea.erretiratutaDago());
-```
-
-## DOM manipulazioa
-
-```js
-const titulua = document.querySelector("h1");
-titulua.textContent = "Titulu berria";
-```
-
-## Ekitaldiak (events)
-
-```js
-document.querySelector("button").addEventListener("click", () => {
-    alert("Kaixo!");
-});
-```
-
-## jQuery
-
-jQueryk `$` funtzioa erabiltzen du CSS selektoreen bidez elementuak
-hautatzeko, bere metodo eta propietate propioak dituen objektu bat
-itzuliz.
-
-## Ekitaldien kudeaketa
-
-`click` metodoak funtzio bat sakatze-ekitaldi bati lotzen dio:
-
-```javascript
-$(document).ready(hasieratu);
-
-function hasieratu() {
-    let botoia = $("#id-botoia");
-    botoia.click(klikaKudeatu);
-}
-
-function klikaKudeatu() {
-    let div = $("#testu-dib");
-    div.fadeOut();
-}
-```
-
-!!! warning "Garrantzitsua"
-    Funtzioak erreferentziaz pasatzen dira (parentesirik gabe)
-    `.ready()`-ri eta `.click()`-i. Parentesiak gehituz gero, funtzioa
-    berehala exekutatzen da, ekitaldiari lotu ordez.
-
-Ohiko beste ekitaldi batzuk: `click`, `dblclick`, `mouseover`.
-
-## Atributuen irakurketa eta idazketa
-
-Eremu baten balioa irakurtzeko `.val()` erabiltzen da, eta checkbox edo
-radio bat markatuta dagoen egiaztatzeko, `.prop("checked")`:
-
-```javascript
-function generoaKudeatu() {
-    let testuKoadroa = $("#txostena");
-    testuKoadroa.val("Ongi etorri Jn.");
-}
-
-let checkboxa = $("#autobusa");
-checkboxa.click(hautatutakoakZenbatu);
-
-function hautatutakoakZenbatu() {
-    let guztira = 0;
-    let idak = ["#autobusa", "#autoa", "#bizikleta", "#trena"];
-    for (let pos in idak) {
-        if ($(idak[pos]).prop("checked")) {
-            guztira++;
-        }
-    }
-}
-```
-
-Zerrenda desplegagarrien balioak ere `.val()`-ekin irakurtzen dira.
-
-## Beste metodo erabilgarri batzuk
-
-- `.slideDown()` / `.slideUp()` — irristatze-animazioarekin erakusten/
-  ezkutatzen dute.
-- `.fadeOut()` / `.fadeIn()` — iraungitze-efektuak.
-- `.addClass()` / `.removeClass()` — CSS klaseak dinamikoki gehitzen/
-  kentzen dituzte.
-- `.html()` — elementu baten barne-edukia aldatzen du.
-
-## Negozio-arauen balidazioa
-
-Ohiko patroi bat aukera bateraezinen konbinazioak balidatzea da,
-adibidez "diesel motor batek ezin du 2300cc gainditu":
-
-```javascript
-function konfigurazioaBaliozkoaDa() {
-    if ($("#diesela").prop("checked") && $("#2300cc").prop("checked")) {
-        alert("Bateraezina: diesela 2300cc-rekin");
-        return false;
-    }
-    return true;
-}
-```
-
-Horrelako egiaztapenek aplikazio interaktiboak eraikitzeko aukera ematen
-dute: balidaziodun formularioak, prezio-kalkulagailuak, produktu-
-konfiguratzaileak, etab., interfazea erabiltzailearen hautaketen arabera
-eguneratuz.
-
-## Datuen fetch-a
-
-```js
-fetch("datuak.json")
-    .then(response => response.json())
-    .then(datuak => console.log(datuak));
-```
+!!! note "Javatik bazatoz"
+    Sintaxi gehiena ezaguna egingo zaizu: `if`, `for`, eragileak, giltzak eta `;`. Apunteetan Javarekiko **aldatzen dena** azpimarratzen dugu, hor baitaude tranpak.

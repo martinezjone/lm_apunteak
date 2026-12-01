@@ -37,6 +37,7 @@ extra_css:
 
 markdown_extensions:
   - admonition
+  - pymdownx.details
   - attr_list
   - md_in_html
   - toc:
@@ -70,6 +71,10 @@ plugins:
             Selectores: Hautatzaileak
             Grid: Grid
             Diseño adaptable: Diseinu moldagarria
+            Misión Txurdi-1: Txurdi-1 misioa
+            El lenguaje: Lengoaia
+            El DOM: DOMa
+            Errores y chuleta: Erroreak eta txuleta
 
 nav:
   - Inicio: index.md
@@ -84,5 +89,9 @@ nav:
       - Diseño adaptable: 03-css/responsive.md
   - XML: 04-xml/index.md
   - XSLT: 05-xslt/index.md
-  - JavaScript: 06-javascript/index.md
+  - JavaScript:
+      - Misión Txurdi-1: 06-javascript/index.md
+      - El lenguaje: 06-javascript/lengoaia.md
+      - El DOM: 06-javascript/dom.md
+      - Errores y chuleta: 06-javascript/txuleta.md
   - CMS: 07-cms/index.md
