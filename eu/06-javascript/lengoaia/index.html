@@ -1,0 +1,1790 @@
+
+<!doctype html>
+<html lang="eu" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Markatzeko Lengoaiak eta Informazioa Kudeatzeko Sistemak apunteak eta ariketak">
+      
+      
+      
+        <link rel="canonical" href="https://martinezjone.github.io/lm_apunteak/eu/06-javascript/lengoaia/">
+      
+      
+        <link rel="prev" href="../">
+      
+      
+        <link rel="next" href="../dom/">
+      
+      
+        
+          <link rel="alternate" href="../../../06-javascript/lengoaia/" hreflang="es">
+        
+          <link rel="alternate" href="./" hreflang="eu">
+        
+      
+      
+      <link rel="icon" href="http://fptxurdinaga.eus/wp-content/uploads/2022/10/favicon-96x96-1.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Lengoaia - Markatzeko Lengoaiak eta Informazioa Kudeatzeko Sistemak</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="#004c95" data-md-color-accent="#e95f15">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#lengoaia" class="md-skip">
+          Joan zuzenean edukira
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Atalburua">
+    <a href="../../" title="Markatzeko Lengoaiak eta Informazioa Kudeatzeko Sistemak" class="md-header__button md-logo" aria-label="Markatzeko Lengoaiak eta Informazioa Kudeatzeko Sistemak" data-md-component="logo">
+      
+  <img src="../../../images/logo.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Markatzeko Lengoaiak eta Informazioa Kudeatzeko Sistemak
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Lengoaia
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="#004c95" data-md-color-accent="#e95f15"  aria-label="Cambiar a modo oscuro"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo oscuro" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="#004c95" data-md-color-accent="#e95f15"  aria-label="Cambiar a modo claro"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Cambiar a modo claro" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+      <div class="md-header__option">
+  <div class="md-select">
+    
+    <button class="md-header__button md-icon" aria-label="Hautatu hizkuntza">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg>
+    </button>
+    <div class="md-select__inner">
+      <ul class="md-select__list">
+        
+          <li class="md-select__item">
+            <a href="../../../06-javascript/lengoaia/" hreflang="es" class="md-select__link">
+              Español
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="./" hreflang="eu" class="md-select__link">
+              Euskara
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Bilatu" placeholder="Bilatu" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Bilatu">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Garbitu" aria-label="Garbitu" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Bilaketa hasieratzen
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Fitxak" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Hasiera
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../01-introduccion/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Sarrera
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../02-html/" class="md-tabs__link">
+          
+  
+  
+  HTML
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../03-css/" class="md-tabs__link">
+          
+  
+  
+  CSS
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../04-xml/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  XML
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../05-xslt/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  XSLT
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../" class="md-tabs__link">
+          
+  
+  
+  JavaScript
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../07-cms/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  CMS
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Nabigazioa" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../" title="Markatzeko Lengoaiak eta Informazioa Kudeatzeko Sistemak" class="md-nav__button md-logo" aria-label="Markatzeko Lengoaiak eta Informazioa Kudeatzeko Sistemak" data-md-component="logo">
+      
+  <img src="../../../images/logo.png" alt="logo">
+
+    </a>
+    Markatzeko Lengoaiak eta Informazioa Kudeatzeko Sistemak
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hasiera
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01-introduccion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sarrera
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HTML
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    HTML
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-html/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Orokorra
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-html/formularioak/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Formularioak
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CSS
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    CSS
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../03-css/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Orokorra
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../03-css/hautatzaileak/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Hautatzaileak
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../03-css/grid/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Grid
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../03-css/responsive/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Diseinu moldagarria
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../04-xml/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    XML
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../05-xslt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    XSLT
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    JavaScript
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    JavaScript
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Txurdi-1 misioa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lengoaia
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lengoaia
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Edukiak">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Edukiak
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#javascript-orri-batean" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        JavaScript orri batean
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="JavaScript orri batean">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#kontsola" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kontsola
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#aldagaiak-eta-motak" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Aldagaiak eta motak
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#arrayak" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Arrayak
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Arrayak">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#hasieran-edo-erdian" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hasieran edo erdian
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#erabiltzaileari-datuak-eskatu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Erabiltzaileari datuak eskatu
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#funtzioak" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Funtzioak
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#baldintzak-eta-konparazioak" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Baldintzak eta konparazioak
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#for-begizta-arrayekin" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        for begizta arrayekin
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#egiaztatu-ulertu-duzula" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Egiaztatu ulertu duzula
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dom/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    DOMa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../txuleta/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Erroreak eta txuleta
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../07-cms/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CMS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Edukiak">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Edukiak
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#javascript-orri-batean" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        JavaScript orri batean
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="JavaScript orri batean">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#kontsola" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kontsola
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#aldagaiak-eta-motak" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Aldagaiak eta motak
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#arrayak" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Arrayak
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Arrayak">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#hasieran-edo-erdian" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Hasieran edo erdian
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#erabiltzaileari-datuak-eskatu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Erabiltzaileari datuak eskatu
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#funtzioak" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Funtzioak
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#baldintzak-eta-konparazioak" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Baldintzak eta konparazioak
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#for-begizta-arrayekin" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        for begizta arrayekin
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#egiaztatu-ulertu-duzula" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Egiaztatu ulertu duzula
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="lengoaia">Lengoaia<a class="headerlink" href="#lengoaia" title="Permanent link">&para;</a></h1>
+<p>Misioaren lehen zatian ontziaren datuak prestatzen dituzu: izena, erregaia, tripulazioa eta kalkuluak. Dena <strong>kontsolan</strong> eta <strong>ontziko ordenagailuan</strong> ikusten da; orria oraindik ez da aldatzen.</p>
+<p>Apunte hauetako adibideek beste kasu bat erabiltzen dute (autobusez egindako txango bat), kodea misiora egokitu behar izan dezazun, ez kopiatu.</p>
+<h2 id="javascript-orri-batean">JavaScript orri batean<a class="headerlink" href="#javascript-orri-batean" title="Permanent link">&para;</a></h2>
+<p>JavaScript kodea aparteko fitxategi batean doa, eta <code>&lt;head&gt;</code>-etik lotzen da, <code>defer</code>-ekin:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="p">&lt;</span><span class="nt">head</span><span class="p">&gt;</span>
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>  <span class="p">&lt;</span><span class="nt">meta</span> <span class="na">charset</span><span class="o">=</span><span class="s">"UTF-8"</span><span class="p">&gt;</span>
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>  <span class="p">&lt;</span><span class="nt">title</span><span class="p">&gt;</span>Nire orria<span class="p">&lt;/</span><span class="nt">title</span><span class="p">&gt;</span>
+<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>  <span class="p">&lt;</span><span class="nt">script</span> <span class="na">src</span><span class="o">=</span><span class="s">"script.js"</span> <span class="na">defer</span><span class="p">&gt;&lt;/</span><span class="nt">script</span><span class="p">&gt;</span>
+<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="p">&lt;/</span><span class="nt">head</span><span class="p">&gt;</span>
+</code></pre></div>
+<p><code>defer</code>-ek scripta <strong>nabigatzaileak HTML osoa irakurri ondoren</strong> exekutatzea eragiten du. Horrela, kodeak orriko elementu bat bilatzen duenean, elementu hori badago. <code>defer</code> duten script bat baino gehiago badaude, agertzen diren ordenan exekutatzen dira.</p>
+<div class="admonition warning">
+<p class="admonition-title"><code>defer</code> gabe, <code>&lt;head&gt;</code>-eko scriptak huts egiten du</p>
+<p><code>defer</code> gabe, scripta <code>&lt;body&gt;</code>-a egon aurretik exekutatzen da: elementu bat hautatzen saiatzen bada, <code>null</code> jasotzen du, eta kontsolan <code>Cannot read properties of null</code> agertzen da.</p>
+</div>
+<p>Ez dago <code>main</code>-ik ezta konpilaziorik ere: nabigatzaileak fitxategia goitik behera irakurtzen du eta lerro bakoitza exekutatzen du.</p>
+<h3 id="kontsola">Kontsola<a class="headerlink" href="#kontsola" title="Permanent link">&para;</a></h3>
+<p><strong>F12</strong>-rekin irekitzen da (<em>Kontsola</em> fitxa), eta zure tresna nagusia da:</p>
+<ul>
+<li><code>console.log(x)</code>-ek kontsolan idazten du, Javako <code>System.out.println</code>-ek bezala. Ez du orrian idazten.</li>
+<li>Erroreak gorriz agertzen dira, fitxategiarekin eta lerroarekin.</li>
+<li>JavaScript zuzenean idatz dezakezu, eta emaitza berehala ikusi.</li>
+</ul>
+<p>Amaierako <code>;</code> aukerakoa da, baina beti jartzen dugu. Maiuskulak eta minuskulak bereizten dira, eta iruzkinak Javan bezala idazten dira: <code>//</code> eta <code>/* */</code>.</p>
+<div class="admonition example">
+<p class="admonition-title">Probatu kontsolan</p>
+<ol>
+<li><code>console.log("kaixo")</code></li>
+<li><code>2 + 3</code></li>
+<li><code>console.log(kaixo)</code> (komatxorik gabe). Irakurri errorea.</li>
+</ol>
+</div>
+<div class="admonition abstract">
+<p class="admonition-title">Misioan: abian jarri</p>
+<p>Ireki <code>index.html</code> eta <code>script.js</code>. 1. saioko iruzkinaren azpian, idatzi <code>console.log</code> bat mezu batekin. Gorde, birkargatu eta egiaztatu kontsolan agertzen dela. Ez du punturik ematen, baina gorde → birkargatu → kontsola zikloak funtzionatzen duela baieztatzen du.</p>
+</div>
+<h2 id="aldagaiak-eta-motak">Aldagaiak eta motak<a class="headerlink" href="#aldagaiak-eta-motak" title="Permanent link">&para;</a></h2>
+<p>JavaScript-en ez da mota idazten: ez dago <code>int</code>-ik ezta <code>String</code>-ik ere. Mota <strong>balioak</strong> du, ez aldagaiak.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="kd">const</span><span class="w"> </span><span class="nx">helmuga</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Donostia"</span><span class="p">;</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="kd">let</span><span class="w"> </span><span class="nx">eserlekuak</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">55</span><span class="p">;</span>
+</code></pre></div>
+<ul>
+<li><strong><code>const</code></strong>: ezin da berriro esleitu (Javako <code>final</code> bezala).</li>
+<li><strong><code>let</code></strong>: berriro esleitu daiteke.</li>
+<li><strong><code>var</code></strong>: modu zaharra. Ez dugu erabiltzen.</li>
+</ul>
+<p>Araua: <strong>hasi <code>const</code>-ekin; balioa aldatu behar baduzu, <code>let</code>.</strong></p>
+<table>
+<thead>
+<tr>
+<th>Mota</th>
+<th>Adibidea</th>
+<th>Xehetasuna</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>string</code></td>
+<td><code>"Donostia"</code>, <code>'Donostia'</code></td>
+<td>Komatxo bakunak edo bikoitzak, berdin da</td>
+</tr>
+<tr>
+<td><code>number</code></td>
+<td><code>55</code>, <code>3.5</code></td>
+<td>Mota bakarra osoentzat eta hamartarrentzat</td>
+</tr>
+<tr>
+<td><code>boolean</code></td>
+<td><code>true</code>, <code>false</code></td>
+<td></td>
+</tr>
+<tr>
+<td><code>undefined</code></td>
+<td></td>
+<td>Baliorik ez duen aldagai baten balioa</td>
+</tr>
+<tr>
+<td><code>null</code></td>
+<td></td>
+<td>Nahita jarritako balio-eza</td>
+</tr>
+</tbody>
+</table>
+<p><code>typeof</code>-ek balio baten mota esaten du:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="ow">typeof</span><span class="w"> </span><span class="s2">"55"</span><span class="p">);</span><span class="w">   </span><span class="c1">// "string"</span>
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="ow">typeof</span><span class="w"> </span><span class="mf">55</span><span class="p">);</span><span class="w">     </span><span class="c1">// "number"</span>
+</code></pre></div>
+<p><code>let</code> aldagai batek mota alda dezake (<code>let x = 5; x = "kaixo";</code>), eta ez dago konpiladorerik abisatzeko: zuk zaindu behar duzu mota.</p>
+<div class="admonition example">
+<p class="admonition-title">Probatu kontsolan</p>
+<ol>
+<li><code>let x = 10; typeof x</code> eta gero <code>x = "hamar"; typeof x</code></li>
+<li><code>const y = 5; y = 6;</code> Irakurri errorea.</li>
+<li><code>"5" + 3</code> eta <code>5 + 3</code></li>
+</ol>
+</div>
+<div class="admonition abstract">
+<p class="admonition-title">Misioan: 1. eta 2. erronkak</p>
+<p>Deklaratu <code>nombreNave</code> (testua) eta erakutsi <code>console.log</code>-ekin. Deklaratu <code>combustible</code> litro kopuru batekin. Ontziko ordenagailuan, <code>combustible</code>-k <code>number</code> gisa agertu behar du, ez <code>string</code> gisa.</p>
+</div>
+<h2 id="arrayak">Arrayak<a class="headerlink" href="#arrayak" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="kd">const</span><span class="w"> </span><span class="nx">ikasleak</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="s2">"Ane"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Iker"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Nora"</span><span class="p">];</span>
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">ikasleak</span><span class="p">[</span><span class="mf">0</span><span class="p">]);</span><span class="w">        </span><span class="c1">// "Ane"</span>
+<a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">ikasleak</span><span class="p">.</span><span class="nx">length</span><span class="p">);</span><span class="w">    </span><span class="c1">// 3  (propietatea: parentesirik GABE)</span>
+</code></pre></div>
+<p>Javarekiko aldeak:</p>
+<ul>
+<li>Ez da tamainarik ezta motarik deklaratzen, eta berez hazten dira.</li>
+<li>Barrutitik kanpo ez dago salbuespenik: <code>ikasleak[10]</code>-ek <code>undefined</code> itzultzen du.</li>
+<li><code>const</code>-ek ez du edukia izozten: <code>const</code> array bati elementuak gehi dakizkioke; ezin dena da beste array bat esleitu.</li>
+</ul>
+<p>Elementuak gehitzeko eta kentzeko:</p>
+<table>
+<thead>
+<tr>
+<th>Metodoa</th>
+<th>Zer egiten du</th>
+<th>Zer itzultzen du</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>push(x)</code></td>
+<td><code>x</code> amaieran gehitzen du</td>
+<td>Luzera berria</td>
+</tr>
+<tr>
+<td><code>pop()</code></td>
+<td>Azkena kentzen du</td>
+<td>Kendutako elementua</td>
+</tr>
+</tbody>
+</table>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="nx">ikasleak</span><span class="p">.</span><span class="nx">push</span><span class="p">(</span><span class="s2">"Jon"</span><span class="p">);</span><span class="w">            </span><span class="c1">// ["Ane", "Iker", "Nora", "Jon"]</span>
+<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="kd">const</span><span class="w"> </span><span class="nx">azkena</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">ikasleak</span><span class="p">.</span><span class="nx">pop</span><span class="p">();</span><span class="w">   </span><span class="c1">// "Jon" kentzen du eta itzultzen du</span>
+</code></pre></div>
+<h3 id="hasieran-edo-erdian">Hasieran edo erdian<a class="headerlink" href="#hasieran-edo-erdian" title="Permanent link">&para;</a></h3>
+<p><strong>Hasieran</strong> lan egiteko, <code>push</code> eta <code>pop</code>-en baliokideak diren bi metodo daude:</p>
+<table>
+<thead>
+<tr>
+<th>Metodoa</th>
+<th>Zer egiten du</th>
+<th>Zer itzultzen du</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>unshift(x)</code></td>
+<td><code>x</code> hasieran gehitzen du</td>
+<td>Luzera berria</td>
+</tr>
+<tr>
+<td><code>shift()</code></td>
+<td>Lehena kentzen du</td>
+<td>Kendutako elementua</td>
+</tr>
+</tbody>
+</table>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="kd">const</span><span class="w"> </span><span class="nx">ikasleak</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="s2">"Ane"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Iker"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Nora"</span><span class="p">];</span>
+<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="nx">ikasleak</span><span class="p">.</span><span class="nx">unshift</span><span class="p">(</span><span class="s2">"Jon"</span><span class="p">);</span><span class="w">              </span><span class="c1">// ["Jon", "Ane", "Iker", "Nora"]</span>
+<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="kd">const</span><span class="w"> </span><span class="nx">lehena</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">ikasleak</span><span class="p">.</span><span class="nx">shift</span><span class="p">();</span><span class="w">      </span><span class="c1">// "Jon" kentzen du eta itzultzen du</span>
+</code></pre></div>
+<p><strong>Edozein posiziotan</strong> aritzeko <code>splice(posizioa, zenbatKendu, ...berriak)</code> erabiltzen da:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="kd">const</span><span class="w"> </span><span class="nx">ikasleak</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span><span class="s2">"Ane"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Iker"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Nora"</span><span class="p">];</span>
+<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>
+<a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="c1">// Txertatu: 1. posizioan, 0 kendu eta "Jon" sartu</span>
+<a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a><span class="nx">ikasleak</span><span class="p">.</span><span class="nx">splice</span><span class="p">(</span><span class="mf">1</span><span class="p">,</span><span class="w"> </span><span class="mf">0</span><span class="p">,</span><span class="w"> </span><span class="s2">"Jon"</span><span class="p">);</span><span class="w">    </span><span class="c1">// ["Ane", "Jon", "Iker", "Nora"]</span>
+<a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a>
+<a id="__codelineno-6-6" name="__codelineno-6-6" href="#__codelineno-6-6"></a><span class="c1">// Kendu: 2. posizioan (orain "Iker" dago), 1 kendu</span>
+<a id="__codelineno-6-7" name="__codelineno-6-7" href="#__codelineno-6-7"></a><span class="nx">ikasleak</span><span class="p">.</span><span class="nx">splice</span><span class="p">(</span><span class="mf">2</span><span class="p">,</span><span class="w"> </span><span class="mf">1</span><span class="p">);</span><span class="w">           </span><span class="c1">// ["Ane", "Jon", "Nora"]</span>
+<a id="__codelineno-6-8" name="__codelineno-6-8" href="#__codelineno-6-8"></a>
+<a id="__codelineno-6-9" name="__codelineno-6-9" href="#__codelineno-6-9"></a><span class="c1">// Ordeztu: 0. posizioan ("Ane"), 1 kendu eta "Maite" sartu</span>
+<a id="__codelineno-6-10" name="__codelineno-6-10" href="#__codelineno-6-10"></a><span class="nx">ikasleak</span><span class="p">.</span><span class="nx">splice</span><span class="p">(</span><span class="mf">0</span><span class="p">,</span><span class="w"> </span><span class="mf">1</span><span class="p">,</span><span class="w"> </span><span class="s2">"Maite"</span><span class="p">);</span><span class="w">  </span><span class="c1">// ["Maite", "Jon", "Nora"]</span>
+</code></pre></div>
+<p>Gogoratu posizioak 0tik hasten direla, eta <code>splice</code> bakoitzak aurrekoak utzi duen arrayaren gainean lan egiten duela.</p>
+<p><code>splice</code>-k kendutako elementuak dituen <strong>array</strong> bat itzultzen du (adibidean <code>["Iker"]</code>), ez elementua bakarrik.</p>
+<p>Balioa badakizu baina posizioa ez, <code>indexOf</code>-ek ematen dizu (edo <code>-1</code>, ez badago):</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="kd">const</span><span class="w"> </span><span class="nx">pos</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">ikasleak</span><span class="p">.</span><span class="nx">indexOf</span><span class="p">(</span><span class="s2">"Jon"</span><span class="p">);</span><span class="w">   </span><span class="c1">// 1</span>
+<a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="nx">ikasleak</span><span class="p">.</span><span class="nx">splice</span><span class="p">(</span><span class="nx">pos</span><span class="p">,</span><span class="w"> </span><span class="mf">1</span><span class="p">);</span><span class="w">               </span><span class="c1">// "Jon" kentzen du</span>
+</code></pre></div>
+<div class="admonition note">
+<p class="admonition-title">Misioan <code>push</code> bakarrik behar duzu</p>
+<p>Gainerakoa badagoela jakiteko da, eta interneteko adibideetan ikusten duzunean ezagutzeko.</p>
+</div>
+<div class="admonition example">
+<p class="admonition-title">Probatu kontsolan</p>
+<ol>
+<li><code>const zerrenda = ["a", "b", "c"]; zerrenda[10]</code></li>
+<li><code>zerrenda.push("d")</code>: begiratu zer itzultzen duen eta nola geratzen den <code>zerrenda</code>.</li>
+<li><code>zerrenda = []</code> (errorea) eta <code>zerrenda.push("e")</code> (zuzena).</li>
+</ol>
+</div>
+<div class="admonition abstract">
+<p class="admonition-title">Misioan: 3. erronka</p>
+<p>Deklaratu <code>tripulacion</code>, gutxienez 3 izen dituen array bat. Jarri nahi dituzun izenak: gero orrian agertuko dira.</p>
+</div>
+<h2 id="erabiltzaileari-datuak-eskatu">Erabiltzaileari datuak eskatu<a class="headerlink" href="#erabiltzaileari-datuak-eskatu" title="Permanent link">&para;</a></h2>
+<p><code>prompt("galdera")</code>-k leiho bat irekitzen du erabiltzaileari datuak eskatzeko.</p>
+<div class="admonition note">
+<p class="admonition-title"><code>prompt()</code>-en emaitza</p>
+<ul>
+<li><strong>Onartu</strong> sakatuz gero, <code>string</code> bat itzultzen du. <code>20</code> idazten baduzu, <code>"20"</code> jasoko duzu. Ezer idatzi gabe onartzen baduzu, <code>""</code> jasoko duzu.</li>
+<li><strong>Utzi</strong> sakatuz gero, <code>null</code> itzultzen du.</li>
+</ul>
+</div>
+<p>Eta hemen dago JavaScript-eko tranparik garrantzitsuena: <strong><code>+</code>-k, testu batekin, kateatu egiten du</strong>.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="mf">30</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mf">20</span><span class="p">);</span><span class="w">        </span><span class="c1">// 50</span>
+<a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="s2">"30"</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s2">"20"</span><span class="p">);</span><span class="w">    </span><span class="c1">// "3020"</span>
+<a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="s2">"5"</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mf">3</span><span class="p">);</span><span class="w">        </span><span class="c1">// "53"</span>
+<a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="s2">"5"</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mf">3</span><span class="p">);</span><span class="w">        </span><span class="c1">// 15   (*, - eta / eragileek zenbakira bihurtzen dute)</span>
+</code></pre></div>
+<p>Testu bat zenbaki bihurtzeko <code>Number()</code> erabiltzen da. Ezin badu bihurtu, <code>NaN</code> itzultzen du (<em>Not a Number</em>, eta, bitxia bada ere, <code>number</code> motakoa da):</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="kd">const</span><span class="w"> </span><span class="nx">gehiago</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">prompt</span><span class="p">(</span><span class="s2">"Zenbat pertsona gehiago datoz?"</span><span class="p">);</span><span class="w">   </span><span class="c1">// 5 idazten da</span>
+<a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a><span class="kd">const</span><span class="w"> </span><span class="nx">guztira</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">eserlekuak</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nb">Number</span><span class="p">(</span><span class="nx">gehiago</span><span class="p">);</span><span class="w">               </span><span class="c1">// 60</span>
+<a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a><span class="nb">Number</span><span class="p">(</span><span class="s2">"kaixo"</span><span class="p">);</span><span class="w">                                            </span><span class="c1">// NaN</span>
+</code></pre></div>
+<div class="admonition note">
+<p class="admonition-title">Sarrera egiaztatu zenbakira bihurtu aurretik</p>
+<p><code>Number(null)</code> eta <code>Number("")</code> bihurketek <code>0</code> ematen dute. Sarrera bertan behera utzi den edo hutsik dagoen jakiteko, egiaztatu <code>gehiago === null</code> edo <code>gehiago === ""</code> <code>Number()</code> erabili aurretik.</p>
+</div>
+<div class="admonition example">
+<p class="admonition-title">Probatu kontsolan</p>
+<p>Intro sakatu aurretik, <strong>pentsatu zer aterako den</strong>:</p>
+<ol>
+<li><code>"400" + "100"</code> eta <code>400 + 100</code></li>
+<li><code>"10" - 2</code> eta <code>"10" + 2</code></li>
+<li><code>Number("25")</code>, <code>Number("kaixo")</code> eta <code>typeof NaN</code></li>
+</ol>
+</div>
+<div class="admonition abstract">
+<p class="admonition-title">Misioan: 4. eta 5. erronkak</p>
+<p>Eskatu <code>prompt</code>-ekin komandantearen izena (<code>comandante</code>). Eskatu litro gehigarriak ere (<code>extra</code>), eta kalkulatu <code>combustibleTotal</code>, <code>combustible</code> eta <code>extra</code> batuz. Ontziko ordenagailuan, <code>extra</code> <code>string</code> gisa agertuko da, eta <code>combustibleTotal</code>-ek <code>number</code> gisa agertu behar du. <code>"400100"</code> bezalako zerbait ikusten baduzu, <code>Number()</code> falta zaizu.</p>
+</div>
+<div class="admonition tip">
+<p class="admonition-title"><code>prompt</code>-ak birkargatzen duzun bakoitzean agertzen dira</p>
+<p>Erantzuteaz nekatzen zarenean (bigarren zatian), jarri iruzkin gisa eta idatzi balio finko bat. Irabazitako puntuak ez dira galtzen:
+<div class="highlight"><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a><span class="c1">// const comandante = prompt("...");</span>
+<a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a><span class="kd">const</span><span class="w"> </span><span class="nx">comandante</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Maialen"</span><span class="p">;</span>
+</code></pre></div></p>
+</div>
+<h2 id="funtzioak">Funtzioak<a class="headerlink" href="#funtzioak" title="Permanent link">&para;</a></h2>
+<p>JavaScript-en funtzioak <strong>balioak</strong> dira: aldagai batean gorde daitezke. Ikastaroan honela idazten ditugu:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="kd">const</span><span class="w"> </span><span class="nx">prezioaKalkulatu</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kd">function</span><span class="w"> </span><span class="p">(</span><span class="nx">km</span><span class="p">,</span><span class="w"> </span><span class="nx">kmPrezioa</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a><span class="w">  </span><span class="k">return</span><span class="w"> </span><span class="nx">km</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="nx">kmPrezioa</span><span class="p">;</span>
+<a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a><span class="p">};</span>
+<a id="__codelineno-11-4" name="__codelineno-11-4" href="#__codelineno-11-4"></a>
+<a id="__codelineno-11-5" name="__codelineno-11-5" href="#__codelineno-11-5"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="nx">prezioaKalkulatu</span><span class="p">(</span><span class="mf">100</span><span class="p">,</span><span class="w"> </span><span class="mf">1.5</span><span class="p">));</span><span class="w">   </span><span class="c1">// 150</span>
+</code></pre></div>
+<ul>
+<li>Parametroek ez dute motarik, ezta emaitzak ere.</li>
+<li><code>return</code> gabe, funtzioak <code>undefined</code> itzultzen du.</li>
+<li><strong>Parentesiekin exekutatzen da; parentesirik gabe funtzioa bera da.</strong> <code>prezioaKalkulatu</code> eta <code>prezioaKalkulatu(100, 1.5)</code> gauza desberdinak dira.</li>
+<li><code>const</code> batean gordeta dagoenez, <strong>bere lerrotik aurrera</strong> bakarrik existitzen da: lehenago deitzen badiozu, errorea ematen du.</li>
+<li>Funtzioaren barruan deklaratutako aldagaiak lokalak dira.</li>
+</ul>
+<div class="admonition example">
+<p class="admonition-title">Probatu kontsolan</p>
+<ol>
+<li><code>const agurtu = function (izena) { return "Kaixo, " + izena; };</code> eta gero <code>agurtu("Ane")</code></li>
+<li>Idatzi <code>agurtu</code> parentesirik gabe.</li>
+</ol>
+</div>
+<div class="admonition abstract">
+<p class="admonition-title">Misioan: 6. erronka</p>
+<p>Sortu <code>calcularCombustible(distancia, consumo)</code> funtzioa, distantzia kontsumoarekin biderkatuta itzultzen duena. Probatzeko, erakutsi <code>calcularCombustible(225, 2)</code> <code>console.log</code>-ekin: <code>450</code> eman behar du.</p>
+</div>
+<h2 id="baldintzak-eta-konparazioak">Baldintzak eta konparazioak<a class="headerlink" href="#baldintzak-eta-konparazioak" title="Permanent link">&para;</a></h2>
+<p><code>if</code>/<code>else</code> Javan bezalakoa da. Aldatzen dena berdintasunaren konparazioa da:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="mf">5</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s2">"5"</span><span class="p">);</span><span class="w">     </span><span class="c1">// true   (==-k motak bihurtzen ditu konparatu aurretik)</span>
+<a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="mf">5</span><span class="w"> </span><span class="o">===</span><span class="w"> </span><span class="s2">"5"</span><span class="p">);</span><span class="w">    </span><span class="c1">// false  (===-k balioa ETA mota konparatzen ditu)</span>
+<a id="__codelineno-12-3" name="__codelineno-12-3" href="#__codelineno-12-3"></a><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">(</span><span class="mf">0</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="s2">""</span><span class="p">);</span><span class="w">      </span><span class="c1">// true   (ustekabea)</span>
+</code></pre></div>
+<p>Araua: <strong>erabili beti <code>===</code> eta <code>!==</code></strong>.</p>
+<p>Baldintza batean, <code>0</code>, <code>""</code>, <code>NaN</code>, <code>null</code>, <code>undefined</code> eta <code>false</code> faltsutzat hartzen dira.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="kd">let</span><span class="w"> </span><span class="nx">tokiaDago</span><span class="p">;</span>
+<a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nx">guztira</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="nx">eserlekuak</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a><span class="w">  </span><span class="nx">tokiaDago</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">true</span><span class="p">;</span>
+<a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a><span class="p">}</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-13-5" name="__codelineno-13-5" href="#__codelineno-13-5"></a><span class="w">  </span><span class="nx">tokiaDago</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">false</span><span class="p">;</span>
+<a id="__codelineno-13-6" name="__codelineno-13-6" href="#__codelineno-13-6"></a><span class="p">}</span>
+</code></pre></div>
+<div class="admonition example">
+<p class="admonition-title">Probatu kontsolan</p>
+<p><code>5 === "5"</code>, <code>5 == "5"</code>, <code>0 == ""</code>, <code>null == undefined</code></p>
+</div>
+<div class="admonition abstract">
+<p class="admonition-title">Misioan: 7. erronka</p>
+<p>Sortu <code>puedeDespegar</code> <code>if</code> batekin: <code>true</code> izan behar du <code>combustibleTotal</code> Martera iristeko behar den erregaia baino handiagoa edo berdina bada. Behar den hori zure funtzioarekin eta <code>script.js</code>-ren hasieran datozen datuekin kalkulatzen duzu: <code>distanciaMarte</code> eta <code>consumoPorMillon</code>. Ez deklaratu berriro.</p>
+</div>
+<h2 id="for-begizta-arrayekin"><code>for</code> begizta arrayekin<a class="headerlink" href="#for-begizta-arrayekin" title="Permanent link">&para;</a></h2>
+<p><code>for</code> klasikoa <strong>Javan bezalakoa</strong> da. Array bat zeharkatzeko <code>length</code> erabiltzen da:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="kd">let</span><span class="w"> </span><span class="nx">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">0</span><span class="p">;</span><span class="w"> </span><span class="nx">i</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="nx">ikasleak</span><span class="p">.</span><span class="nx">length</span><span class="p">;</span><span class="w"> </span><span class="nx">i</span><span class="o">++</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a><span class="w">  </span><span class="nx">console</span><span class="p">.</span><span class="nx">log</span><span class="p">((</span><span class="nx">i</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mf">1</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="s2">". ikaslea: "</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nx">ikasleak</span><span class="p">[</span><span class="nx">i</span><span class="p">]);</span>
+<a id="__codelineno-14-3" name="__codelineno-14-3" href="#__codelineno-14-3"></a><span class="p">}</span>
+</code></pre></div>
+<p>Kontuz parentesiekin: <code>"Ikaslea " + i + 1</code> idazten baduzu, kateatu egiten du eta <code>Ikaslea 01</code> idazten du. <code>"Ikaslea " + (i + 1)</code> idatzi behar da.</p>
+<div class="admonition example">
+<p class="admonition-title">Probatu kontsolan</p>
+<ol>
+<li>1etik 10era erakusten duen <code>for</code> bat.</li>
+<li>Array bat zeharkatzean, aldatu <code>&lt;</code> <code>&lt;=</code>-gatik eta begiratu amaierako <code>undefined</code>-ari.</li>
+</ol>
+</div>
+<div class="admonition abstract">
+<p class="admonition-title">Misioan: 8. erronka</p>
+<p>Sortu <code>mostrarTripulacion()</code> funtzioa, <code>tripulacion</code>-eko izen bakoitza kontsolan <code>for</code> batekin erakusten duena. Gero, <strong>deitu</strong> funtzioari emaitza ikusteko. Erronka honekin lehen zatia amaitzen duzu.</p>
+</div>
+<h2 id="egiaztatu-ulertu-duzula">Egiaztatu ulertu duzula<a class="headerlink" href="#egiaztatu-ulertu-duzula" title="Permanent link">&para;</a></h2>
+<ol>
+<li>Zein mota du <code>"400"</code>-k? Eta <code>400</code>-ek?</li>
+<li>Zergatik egin daiteke <code>push</code> <code>const</code>-ekin deklaratutako array batean?</li>
+<li>Zer ematen dute <code>"3" + 4</code>-k eta <code>"3" * 4</code>-k?</li>
+<li>Zer alde dago <code>f</code> eta <code>f()</code> artean?</li>
+<li>Zer idazten du <code>"Ikaslea " + 0 + 1</code>-ek?</li>
+</ol>
+<details class="note">
+<summary>Erantzunak</summary>
+<ol>
+<li><code>string</code> eta <code>number</code>.</li>
+<li><code>const</code>-ek aldagaia berriro esleitzea bakarrik eragozten duelako, ez haren edukia aldatzea.</li>
+<li><code>"34"</code> eta <code>12</code>.</li>
+<li><code>f</code> funtzioa da; <code>f()</code>-k exekutatu egiten du.</li>
+<li><code>"Ikaslea 01"</code>: testu bat dagoenez, <code>+</code>-k kateatu egiten du.</li>
+</ol>
+</details>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Igo goraino
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Orri-oina" >
+        
+          
+          <a href="../" class="md-footer__link md-footer__link--prev" aria-label="Aurrekoa: Txurdi-1 misioa">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Aurrekoa
+              </span>
+              <div class="md-ellipsis">
+                Txurdi-1 misioa
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../dom/" class="md-footer__link md-footer__link--next" aria-label="Hurrengoa: DOMa">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Hurrengoa
+              </span>
+              <div class="md-ellipsis">
+                DOMa
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Arbelean kopiatuta", "clipboard.copy": "Kopiatu arbelean", "search.result.more.one": "Bat gehiago orri honetan", "search.result.more.other": "# gehiago orri honetan", "search.result.none": "Bat datorren dokumenturik ez", "search.result.one": "Bat datorren dokumentu bat", "search.result.other": "Bat datozen # dokumentu", "search.result.placeholder": "Idatzi bilatzen hasteko", "search.result.term.missing": "Falta da", "select.version": "Hautatu bertsioa"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
