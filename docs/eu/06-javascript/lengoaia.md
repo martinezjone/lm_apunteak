@@ -161,10 +161,11 @@ ikasleak.splice(pos, 1);               // "Jon" kentzen du
 
 ## Erabiltzaileari datuak eskatu
 
-`prompt("galdera")`-k leiho bat irekitzen du eta idatzitakoa itzultzen du. Bertan behera uzten bada, `null` itzultzen du.
+`prompt("galdera")`-k leiho bat irekitzen du erabiltzaileari datuak eskatzeko.
 
-!!! danger "`prompt`-ek beti testua itzultzen du"
-    `20` idatzi arren, `"20"` testua iristen da.
+!!! note "`prompt()`-en emaitza"
+    - **Onartu** sakatuz gero, `string` bat itzultzen du. `20` idazten baduzu, `"20"` jasoko duzu. Ezer idatzi gabe onartzen baduzu, `""` jasoko duzu.
+    - **Utzi** sakatuz gero, `null` itzultzen du.
 
 Eta hemen dago JavaScript-eko tranparik garrantzitsuena: **`+`-k, testu batekin, kateatu egiten du**.
 
@@ -182,6 +183,9 @@ const gehiago = prompt("Zenbat pertsona gehiago datoz?");   // 5 idazten da
 const guztira = eserlekuak + Number(gehiago);               // 60
 Number("kaixo");                                            // NaN
 ```
+
+!!! note "Sarrera egiaztatu zenbakira bihurtu aurretik"
+    `Number(null)` eta `Number("")` bihurketek `0` ematen dute. Sarrera bertan behera utzi den edo hutsik dagoen jakiteko, egiaztatu `gehiago === null` edo `gehiago === ""` `Number()` erabili aurretik.
 
 !!! example "Probatu kontsolan"
     Intro sakatu aurretik, **pentsatu zer aterako den**:

@@ -161,10 +161,11 @@ alumnado.splice(pos, 1);               // quita "Jon"
 
 ## Pedir datos al usuario
 
-`prompt("pregunta")` abre una ventana y devuelve lo que se escribe. Si se cancela, devuelve `null`.
+`prompt("pregunta")` abre una ventana para pedir datos al usuario.
 
-!!! danger "`prompt` siempre devuelve texto"
-    Aunque se escriba `20`, lo que llega es el texto `"20"`.
+!!! note "Qué devuelve `prompt()`"
+    - Si pulsas **Aceptar**, devuelve un `string`. Si escribes `20`, devuelve `"20"`. Si aceptas con el campo vacío, devuelve `""`.
+    - Si pulsas **Cancelar**, devuelve `null`.
 
 Y aquí está la trampa más importante de JavaScript: **`+` con un texto concatena**.
 
@@ -182,6 +183,9 @@ const extra = prompt("¿Cuántas personas más vienen?");   // se escribe 5
 const total = plazas + Number(extra);                     // 60
 Number("hola");                                           // NaN
 ```
+
+!!! note "Comprueba la entrada antes de convertirla a número"
+    `Number(null)` y `Number("")` devuelven `0`. Para saber si se canceló la entrada o si el campo quedó vacío, comprueba `extra === null` o `extra === ""` antes de usar `Number()`.
 
 !!! example "Pruébalo en la consola"
     Antes de pulsar Intro, **piensa qué va a salir**:
